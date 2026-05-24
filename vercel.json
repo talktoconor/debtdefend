@@ -1,0 +1,14 @@
+{
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "build": {
+    "env": {
+      "NEXT_PUBLIC_GA_ID": "@next_public_ga_id",
+      "NEXT_PUBLIC_META_PIXEL_ID": "@next_public_meta_pixel_id",
+      "ANTHROPIC_API_KEY": "@anthropic_api_key",
+      "STRIPE_SECRET_KEY": "@stripe_secret_key",
+      "STRIPE_PUBLISHABLE_KEY": "@stripe_publishable_key",
+      "RESEND_API_KEY": "@resend_api_key"
+    }
+  }
+}
